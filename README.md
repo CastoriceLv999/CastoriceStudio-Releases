@@ -1,70 +1,60 @@
 <div align="center">
 
-<img src="images/icon.png" width="140" alt="Castorice MD">
+<img src="images/icon.png" width="132" alt="Castorice Studio">
 
-# Castorice MD
+# Castorice Studio
 
-**让每一篇笔记，都有遐蝶相伴。**
+**和遐蝶一起，写作、研究、创作。**
 
-[![Version](https://img.shields.io/github/v/release/CastoriceLv999/CastoriceMD-Releases?include_prereleases&filter=md-v*&label=version&color=8b6fc0)](https://github.com/CastoriceLv999/CastoriceMD-Releases/releases)
+[下载 Windows x64 便携版](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.22-preview.31) · [查看所有版本](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases) · [English](#english)
 
-[**下载 / Download**](https://github.com/CastoriceLv999/CastoriceMD-Releases/releases) · [English](#english)
-
-<img src="images/workspace.png" width="100%" alt="Castorice MD 主界面 / Castorice MD main window">
+<img src="images/workspace.png" width="100%" alt="Castorice Studio 工作台与遐蝶对话">
 
 </div>
 
-Castorice MD 是 Windows 上的 Markdown 工作台。文档保存为本地 `.md` 文件，写作和阅读时可以随时问遐蝶。这里提供安装包、更新清单和官方插件目录。
+Castorice Studio 是一款 Windows 本地创作与知识工作台。你可以在同一个空间里查资料、读论文、写笔记、画白板，也可以接入音乐、影院、语音和真实的摄像头开发板。文档保存在本机，Markdown 文件可直接交给其他编辑器使用。
 
-- **写作与整理**　富文本与源码切换，表格、公式、双链、分屏、版本历史和崩溃恢复。
-- **遐蝶问答**　总结文档、就选中文字提问、双语翻译和论文阅读。支持本机 Ollama 和在线模型。
-- **个性化**　四季湖景、玻璃效果、动态壁纸和会互动的遐蝶伙伴。
-- **官方插件**　音乐、影院和语音，按需安装。
+## 第一次使用
 
-<img src="images/plugins.png" width="100%" alt="官方插件页 / Official plugins">
+1. 打开[当前预览版](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.22-preview.31)，下载文件名以 `-portable.zip` 结尾的压缩包。
+2. 解压到一个可写的独立文件夹，保留其中的 `extensions` 和 `Castorice.portable`，运行 **Castorice Studio.exe**。
+3. 按 `Ctrl+K` 搜索操作，按 `Ctrl+J` 打开遐蝶。基础写作和阅读可以独立使用。想让多个应用共用模型与审批，可从「设置 → Agent 中枢」连接 [Castorice Hub](https://github.com/CastoriceLv999/CastoriceHub)。
 
-## 安装
+**从旧版迁移**　先退出旧程序并备份 `Castorice Data`。把备份的副本放在新程序旁，保留新版 `extensions`。旧版本的更新地址已变，首次请手动迁移。请勿公开上传数据文件夹。换电脑或 Windows 账户后，可能需要重新配对和配置密钥。
 
-需要 Windows x64。目前是预览版。
+## 从资料库添加能力
 
-1. 打开[下载页](https://github.com/CastoriceLv999/CastoriceMD-Releases/releases)，在最新的 Castorice MD 版本下选择 `castorice-md-…-portable.zip`。
-2. 解压整个文件夹，运行 `Castorice MD.exe`。
+打开「资料库 → 插件 → 发现」，按需启用。只有你授权的插件才能访问对应设备或服务。
 
-`.tar.gz` 和 `.json` 供软件自动更新使用，不需要手动下载。名为 `catalog` 的条目存放插件目录和更新信息，也不用下载。
+| 插件 | 可以做什么 |
+| --- | --- |
+| Castorice Music | 在阅读时控制网易云音乐、QQ 音乐或酷狗音乐，显示歌词与频谱 |
+| Castorice Cinema | 在正文、影院和沉浸模式间切换，搜索节目、选集和查看播放进度 |
+| Castorice Voice | 本机语音输入与朗读，支持系统语音或另行配置 BreezeTTS |
+| Castorice Camera | 通过 USB 连接装有 DoOnce 的松果 CAM，查看镜头与板端、自动标定、语音陪伴及回放拼图进度 |
 
-程序还没有 Windows 代码签名，首次运行时系统可能弹出提醒。请只从本页下载，可用版本说明中的 SHA-256 核对文件：
+<img src="images/plugins.png" width="100%" alt="Castorice Studio 官方插件">
+
+音乐与视频的可用范围由对应平台、地区和账户权益决定。相机插件需要自备开发板和板端程序。使用云端问答可能产生费用。DoOnce 的取片区看图需单独开启，录音在本地转写。
+
+## 更新与核验
+
+Studio 会检查已签名的预览更新，安装后需重启。发行页中的 `.tar.gz`、`.json` 以及 `catalog` 由程序使用。便携 ZIP 的 SHA-256 可与发行说明比对。更新签名与 Windows 代码签名用途不同，本预览的 EXE 尚无 Authenticode 签名。
 
 ```powershell
-Get-FileHash .\castorice-md-*-portable.zip
+Get-FileHash .\castorice-studio-*-portable.zip -Algorithm SHA256
 ```
-
-## 更新
-
-在软件内检查更新，重启后生效。更新包会先验证签名再安装。手动升级时，请保留原文件夹中的 `Castorice Data`，里面有你的设置、密钥和默认空间，请勿分享给他人。
-
-## 相关项目
-
-- [Castorice Hub](https://github.com/CastoriceLv999/CastoriceHub)：可选的本机 Agent 服务，也可在软件的「设置 → Agent 中枢」中安装。
-
-Castorice MD 基于 MIT 许可的 [ArcMD](https://github.com/Ciao1019/ArcMD) 开发，许可证全文随安装包提供。遐蝶是游戏《崩坏：星穹铁道》中的角色，相关形象权利归原权利方所有。本项目为个人作品，与游戏官方无关。
-
----
 
 ## English
 
-Castorice MD is a Markdown workspace for Windows. Documents are saved as local `.md` files, and you can ask Castorice for help while you write or read. This repository hosts the downloads, update manifests and official plugin catalog.
+**Castorice Studio** is a local workspace for writing, research, media and connected devices. Read papers beside your notes, work on whiteboards and databases, or talk to Castorice. Your Markdown files stay on your computer.
 
-- **Writing**: rich text and source modes, tables, formulas, wiki links, split panes, version history and crash recovery.
-- **Ask Castorice**: document summaries, questions about a selection, bilingual translation and paper reading with local Ollama or online models.
-- **Appearance**: four-season lake scenery, glass effects, live wallpapers and an interactive companion.
-- **Official plugins**: music, cinema and voice, installed only if you want them.
+[Download the Windows x64 preview](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.22-preview.31). Extract the entire `-portable.zip` and launch **Castorice Studio.exe**. When moving from a previous build, quit it first and copy a backup of `Castorice Data` next to the new executable. Keep the new `extensions` folder. Old builds may not find this channel.
 
-**Install.** Windows x64 is required, and this is a preview. On the [download page](https://github.com/CastoriceLv999/CastoriceMD-Releases/releases), choose `castorice-md-…-portable.zip` under the latest Castorice MD version, extract the whole folder and run `Castorice MD.exe`. The `.tar.gz`, `.json` and `catalog` items are used by the app itself.
+Choose Music, Cinema, Voice or Camera under **Library → Plugins → Discover**. Camera requires a PineaCAM with DoOnce. [Castorice Hub](https://github.com/CastoriceLv999/CastoriceHub) is optional. Service availability and charges depend on your providers. Updates use signed manifests. The executable is not yet Authenticode-signed.
 
-The program has no Windows code signature yet, so Windows may show a warning the first time. Download it only from this page and compare its SHA-256 with the release notes.
+---
 
-**Update.** Check for updates inside the app and restart. Packages are verified before installation. For a manual upgrade, keep the `Castorice Data` folder, which holds your settings, keys and default spaces. Do not share it.
+Castorice Studio 基于 MIT 许可的 [ArcMD](https://github.com/Ciao1019/ArcMD)，许可随包附带。遐蝶的角色权益归《崩坏：星穹铁道》相关权利人所有。本项目为个人创作，与游戏官方无隶属关系。
 
-**Related.** [Castorice Hub](https://github.com/CastoriceLv999/CastoriceHub) is an optional local Agent service that can also be installed from the app's settings.
-
-Castorice MD is based on the MIT-licensed [ArcMD](https://github.com/Ciao1019/ArcMD). The license text ships with each package. Castorice is a character from Honkai: Star Rail, and rights to the character belong to their owners. This is a personal project with no official connection to the game.
+Built on the MIT-licensed [ArcMD](https://github.com/Ciao1019/ArcMD). Castorice belongs to the rights holders of Honkai: Star Rail. This is an independent project.
