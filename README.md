@@ -55,6 +55,6 @@ Choose Music, Cinema, Voice or Camera under **Library → Plugins → Discover**
 
 ---
 
-Castorice Studio 基于 MIT 许可的 [ArcMD](https://github.com/Ciao1019/ArcMD)，许可随包附带。遐蝶的角色权益归《崩坏：星穹铁道》相关权利人所有。本项目为个人创作，与游戏官方无隶属关系。
+Castorice Studio 的 Markdown 编辑器中，部分功能基于 [ArcMD](https://github.com/Ciao1019/ArcMD) 0.8.4 开发。原项目的 MIT 许可证随包附带。遐蝶的角色权益归《崩坏：星穹铁道》相关权利人所有。本项目为个人创作，与游戏官方无隶属关系。
 
-Built on the MIT-licensed [ArcMD](https://github.com/Ciao1019/ArcMD). Castorice belongs to the rights holders of Honkai: Star Rail. This is an independent project.
+Some features of the Markdown editor in Castorice Studio are based on [ArcMD](https://github.com/Ciao1019/ArcMD) 0.8.4. The distribution includes the original MIT license. Castorice belongs to the rights holders of Honkai: Star Rail. This is an independent project.
