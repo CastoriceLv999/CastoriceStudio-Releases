@@ -6,7 +6,7 @@
 
 **和遐蝶一起，写作、研究、创作。**
 
-[下载 Windows x64 便携版](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.22-preview.31) · [查看所有版本](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases) · [English](#english)
+[下载 Windows x64 便携版](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.34-preview.31) · [查看所有版本](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases) · [English](#english)
 
 <img src="images/workspace.png" width="100%" alt="Castorice Studio 工作台与遐蝶对话">
 
@@ -16,7 +16,7 @@ Castorice Studio 是一款 Windows 本地创作与知识工作台。你可以在
 
 ## 第一次使用
 
-1. 打开[当前预览版](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.22-preview.31)，下载文件名以 `-portable.zip` 结尾的压缩包。
+1. 打开[当前预览版](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.34-preview.31)，下载文件名以 `-portable.zip` 结尾的压缩包。
 2. 解压到一个可写的独立文件夹，保留其中的 `extensions` 和 `Castorice.portable`，运行 **Castorice Studio.exe**。
 3. 按 `Ctrl+K` 搜索操作，按 `Ctrl+J` 打开遐蝶。基础写作和阅读可以独立使用。想让多个应用共用模型与审批，可从「设置 → Agent 中枢」连接 [Castorice Hub](https://github.com/CastoriceLv999/CastoriceHub)。
 
@@ -49,12 +49,12 @@ Get-FileHash .\castorice-studio-*-portable.zip -Algorithm SHA256
 
 **Castorice Studio** is a local workspace for writing, research, media and connected devices. Read papers beside your notes, work on whiteboards and databases, or talk to Castorice. Your Markdown files stay on your computer.
 
-[Download the Windows x64 preview](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.22-preview.31). Extract the entire `-portable.zip` and launch **Castorice Studio.exe**. When moving from a previous build, quit it first and copy a backup of `Castorice Data` next to the new executable. Keep the new `extensions` folder. Old builds may not find this channel.
+[Download the Windows x64 preview](https://github.com/CastoriceLv999/CastoriceStudio-Releases/releases/tag/studio-v1.0.34-preview.31). Extract the entire `-portable.zip` and launch **Castorice Studio.exe**. When moving from a previous build, quit it first and copy a backup of `Castorice Data` next to the new executable. Keep the new `extensions` folder. Old builds may not find this channel.
 
 Choose Music, Cinema, Voice or Camera under **Library → Plugins → Discover**. Camera requires a PineaCAM with DoOnce. [Castorice Hub](https://github.com/CastoriceLv999/CastoriceHub) is optional. Service availability and charges depend on your providers. Updates use signed manifests. The executable is not yet Authenticode-signed.
 
 ---
 
-Castorice Studio 的 Markdown 编辑器中，部分功能基于 [ArcMD](https://github.com/Ciao1019/ArcMD) 0.8.4 开发。原项目的 MIT 许可证随包附带。遐蝶的角色权益归《崩坏：星穹铁道》相关权利人所有。本项目为个人创作，与游戏官方无隶属关系。
+Castorice Studio 的 Markdown 编辑器中，部分功能基于 [ArcMD](https://github.com/Ciao1019/ArcMD) 0.8.4 开发，后续也同步了 [1.0.0 的文档功能](https://github.com/Ciao1019/ArcMD/releases/tag/v1.0.0)。原项目的 MIT 许可证随包附带。遐蝶的角色权益归《崩坏：星穹铁道》相关权利人所有。本项目为个人创作，与游戏官方无隶属关系。
 
-Some features of the Markdown editor in Castorice Studio are based on [ArcMD](https://github.com/Ciao1019/ArcMD) 0.8.4. The distribution includes the original MIT license. Castorice belongs to the rights holders of Honkai: Star Rail. This is an independent project.
+Some features of the Markdown editor in Castorice Studio are based on [ArcMD](https://github.com/Ciao1019/ArcMD) 0.8.4 and incorporate [Markdown updates from version 1.0.0](https://github.com/Ciao1019/ArcMD/releases/tag/v1.0.0). The distribution includes the original MIT license. Castorice belongs to the rights holders of Honkai: Star Rail. This is an independent project.
